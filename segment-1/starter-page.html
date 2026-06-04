@@ -3,9 +3,12 @@
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <!-- BUG 1: Title is a generic placeholder — should be descriptive and keyword-rich -->
-  <title>Page Title Here</title>
-  <!-- BUG 2: Meta description is missing entirely -->
+  <title>Website Studio — AI Landing Page Builder by Search Atlas</title>
+  <meta name="description" content="Website Studio by Search Atlas is an AI landing page builder that turns a single prompt into a fully structured, SEO-ready marketing page — generated, hosted, and ready to convert.">
+  <meta property="og:type" content="website">
+  <meta property="og:site_name" content="Search Atlas">
+  <meta property="og:title" content="Website Studio — AI Landing Page Builder by Search Atlas">
+  <meta property="og:description" content="Website Studio by Search Atlas is an AI landing page builder that turns a single prompt into a fully structured, SEO-ready marketing page — generated, hosted, and ready to convert.">
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link href="https://fonts.googleapis.com/css2?family=Inter+Tight:ital,wght@0,100..900;1,100..900&display=swap" rel="stylesheet">
@@ -632,19 +635,20 @@
   <a href="#" class="nav-cta">Generate Your Page Now</a>
 </nav>
 
+<main>
+
 <!-- ── HERO ── -->
 <section class="hero">
   <div class="hero-badge">
     <span>AI Landing Page Builder</span>
   </div>
   <div class="hero-text">
-    <!-- BUG 3: This is an H1, but "What Is Website Studio?" below is also an H1. Only one H1 per page. -->
     <h1 class="hero-headline">Meet Website Studio</h1>
     <p class="hero-sub">Generate high-converting landing pages with our AI Website Builder that turns a single prompt into a fully structured marketing page, ready to rank, go live, and perform instantly.</p>
   </div>
   <div class="hero-ctas">
     <a href="#" class="btn-primary">Generate Your Page Now</a>
-    <a href="#" class="btn-secondary"><i class="fa-solid fa-play" style="font-size:16px"></i> Watch Demo</a>
+    <a href="#" class="btn-secondary"><i aria-hidden="true" class="fa-solid fa-play" style="font-size:16px"></i> Watch Demo</a>
   </div>
 </section>
 
@@ -656,8 +660,7 @@
     </p>
     <div class="testimonial-author">
       <div class="testimonial-avatar">
-        <!-- BUG 5: Missing meaningful alt text on both images below -->
-        <img src="https://www.figma.com/api/mcp/asset/ab623ef9-9c59-4a81-b85e-2b112d5ce33f" alt="">
+        <img src="https://www.figma.com/api/mcp/asset/ab623ef9-9c59-4a81-b85e-2b112d5ce33f" alt="Bruce Beck, CEO at DB&amp;R" width="130" height="130" loading="lazy">
       </div>
       <div style="text-align:center">
         <div class="testimonial-name">Bruce Beck</div>
@@ -695,8 +698,7 @@
 <section class="what-is">
   <div class="what-is-inner">
     <div class="what-is-left">
-      <!-- BUG 3 (cont): Second H1 — this should be an H2 -->
-      <h1 class="what-is-heading">What Is Website Studio?</h1>
+      <h2 class="what-is-heading">What Is Website Studio?</h2>
       <div class="what-is-body">
         <p><strong>Website Studio</strong> by Search Atlas is an AI Landing Page Builder that automatically generates complete, conversion-ready landing pages. Pages are created, structured, and published from a single input, ready to rank, capture demand, and convert.</p>
         <br>
@@ -707,8 +709,7 @@
       <a href="#" class="btn-primary" style="align-self:flex-start">Get Started Now</a>
     </div>
     <div class="what-is-image">
-      <!-- BUG 5 (cont): Empty alt on a meaningful content image -->
-      <img src="https://www.figma.com/api/mcp/asset/5afc0714-14d7-4e76-b237-850e4813ce12" alt="">
+      <img src="https://www.figma.com/api/mcp/asset/5afc0714-14d7-4e76-b237-850e4813ce12" alt="Website Studio dashboard showing an AI-generated landing page open in the editor" width="740" height="714" loading="lazy">
     </div>
   </div>
 </section>
@@ -721,76 +722,76 @@
     </div>
     <div class="features-row">
       <div class="feature-item">
-        <div class="feature-icon"><i class="fa-regular fa-keyboard"></i></div>
+        <div class="feature-icon"><i aria-hidden="true" class="fa-regular fa-keyboard"></i></div>
         <div class="feature-text">
-          <div class="feature-title">Prompt-Based Page Creation</div>
+          <h3 class="feature-title">Prompt-Based Page Creation</h3>
           <p class="feature-desc">Generate complete marketing pages from an input. Every page includes a hero, features, testimonials, and CTAs, fully structured — automatically.</p>
         </div>
       </div>
       <div class="feature-item">
-        <div class="feature-icon"><i class="fa-regular fa-copy"></i></div>
+        <div class="feature-icon"><i aria-hidden="true" class="fa-regular fa-copy"></i></div>
         <div class="feature-text">
-          <div class="feature-title">Clone Website Mode</div>
+          <h3 class="feature-title">Clone Website Mode</h3>
           <p class="feature-desc">Recreate the structure and visual style of any page. A ready-to-edit version accelerates redesigns, iterations, and production speed.</p>
         </div>
       </div>
       <div class="feature-item">
-        <div class="feature-icon"><i class="fa-solid fa-arrow-pointer"></i></div>
+        <div class="feature-icon"><i aria-hidden="true" class="fa-solid fa-arrow-pointer"></i></div>
         <div class="feature-text">
-          <div class="feature-title">PPC Landing Page Generator</div>
+          <h3 class="feature-title">PPC Landing Page Generator</h3>
           <p class="feature-desc">Create campaign-specific pages aligned with ad intent. Every page includes conversion elements, speed, and relevance signals required for performance.</p>
         </div>
       </div>
     </div>
     <div class="features-row four-col">
       <div class="feature-item">
-        <div class="feature-icon"><i class="fa-solid fa-bolt"></i></div>
+        <div class="feature-icon"><i aria-hidden="true" class="fa-solid fa-bolt"></i></div>
         <div class="feature-text">
-          <div class="feature-title">Static CDN Hosting</div>
+          <h3 class="feature-title">Static CDN Hosting</h3>
           <p class="feature-desc">Pages are published as static assets on a global CDN edge network. Fast load times and 90+ Lighthouse scores come built in by default.</p>
         </div>
       </div>
       <div class="feature-item">
-        <div class="feature-icon"><i class="fa-solid fa-sparkles"></i></div>
+        <div class="feature-icon"><i aria-hidden="true" class="fa-solid fa-sparkles"></i></div>
         <div class="feature-text">
-          <div class="feature-title">AI Page Editing &amp; Iteration</div>
+          <h3 class="feature-title">AI Page Editing &amp; Iteration</h3>
           <p class="feature-desc">Update copy, layout, visuals, and sections through commands or visual controls. Faster testing cycles drive continuous performance gains.</p>
         </div>
       </div>
       <div class="feature-item">
-        <div class="feature-icon"><i class="fa-solid fa-i-cursor"></i></div>
+        <div class="feature-icon"><i aria-hidden="true" class="fa-solid fa-i-cursor"></i></div>
         <div class="feature-text">
-          <div class="feature-title">Lead Capture Forms</div>
+          <h3 class="feature-title">Lead Capture Forms</h3>
           <p class="feature-desc">Capture leads directly on every page with built-in forms. Structured inputs streamline follow-up and campaign workflows.</p>
         </div>
       </div>
       <div class="feature-item">
-        <div class="feature-icon"><i class="fa-solid fa-code"></i></div>
+        <div class="feature-icon"><i aria-hidden="true" class="fa-solid fa-code"></i></div>
         <div class="feature-text">
-          <div class="feature-title">Tracking Script Support</div>
+          <h3 class="feature-title">Tracking Script Support</h3>
           <p class="feature-desc">Add GA4, Google Tag Manager, Meta Pixel, and custom scripts directly. Full analytics and retargeting run without code changes.</p>
         </div>
       </div>
     </div>
     <div class="features-row">
       <div class="feature-item">
-        <div class="feature-icon"><i class="fa-solid fa-globe"></i></div>
+        <div class="feature-icon"><i aria-hidden="true" class="fa-solid fa-globe"></i></div>
         <div class="feature-text">
-          <div class="feature-title">Custom Domain &amp; Instant Publishing</div>
+          <h3 class="feature-title">Custom Domain &amp; Instant Publishing</h3>
           <p class="feature-desc">Connect domains and launch pages immediately. Full deployment control removes delays and external dependencies.</p>
         </div>
       </div>
       <div class="feature-item">
-        <div class="feature-icon"><i class="fa-regular fa-user"></i></div>
+        <div class="feature-icon"><i aria-hidden="true" class="fa-regular fa-user"></i></div>
         <div class="feature-text">
-          <div class="feature-title">Built for Marketers, Not Developers</div>
+          <h3 class="feature-title">Built for Marketers, Not Developers</h3>
           <p class="feature-desc">Every page is structured for conversion and SEO, with semantic HTML, optimized meta tags, and schema markup applied automatically.</p>
         </div>
       </div>
       <div class="feature-item">
-        <div class="feature-icon"><i class="fa-regular fa-id-card"></i></div>
+        <div class="feature-icon"><i aria-hidden="true" class="fa-regular fa-id-card"></i></div>
         <div class="feature-text">
-          <div class="feature-title">White-Label Website Builder for Agencies</div>
+          <h3 class="feature-title">White-Label Website Builder for Agencies</h3>
           <p class="feature-desc">Create and deliver fully branded pages under your own name. Website Studio gives full ownership, faster production, and a scalable way to deliver client work.</p>
         </div>
       </div>
@@ -799,10 +800,38 @@
 </section>
 
 <!-- ── GETTING STARTED ── -->
-<!-- SECTION PLACEHOLDER: Getting Started — build this section from the figma-spec-section.html reference.
-     All CSS classes you need already exist in this file: .steps-grid, .step-card, .step-card-top, .step-num, .step-title, .step-desc, .btn-primary
-     The section heading and subheading CSS (.section-heading, .section-subheading) also exist.
-     Wrap everything in <section class="section"><div class="section-inner">...</div></section> -->
+<section class="section">
+  <div class="section-inner">
+    <h2 class="section-heading">Getting Started with Website Studio AI Landing Page Builder</h2>
+    <p class="section-subheading">Start in Website Studio by describing the page you want to create. Once submitted, the landing page creator generates the full layout and sections, ready for editing and publishing in minutes.</p>
+    <div class="steps-grid">
+      <div class="step-card">
+        <div class="step-card-top">
+          <div class="step-num">01</div>
+          <h3 class="step-title">Describe your page in a single prompt</h3>
+          <p class="step-desc">Describe your page in plain language — include your product, audience, location, style, colors, and key elements. Website Studio generates a complete page structure aligned with your intent.</p>
+        </div>
+        <a href="#" class="btn-primary">Get Started Now</a>
+      </div>
+      <div class="step-card">
+        <div class="step-card-top">
+          <div class="step-num">02</div>
+          <h3 class="step-title">Edit with commands or visual controls</h3>
+          <p class="step-desc">Update copy, visuals, layout, or sections through commands or visual controls. Skip this step when the page already matches your campaign.</p>
+        </div>
+        <a href="#" class="btn-primary">Explore Editing Tools</a>
+      </div>
+      <div class="step-card">
+        <div class="step-card-top">
+          <div class="step-num">03</div>
+          <h3 class="step-title">Publish and Launch instantly</h3>
+          <p class="step-desc">Connect your domain and go live on CDN-hosted pages with free SSL, tracking scripts, and lead capture already in place — no hosting setup or external tools required.</p>
+        </div>
+        <a href="#" class="btn-primary">Launch Your Page</a>
+      </div>
+    </div>
+  </div>
+</section>
 
 <!-- ── COMPARISON TABLE ── -->
 <section class="section" style="background:var(--bg)">
@@ -826,35 +855,35 @@
         <tbody>
           <tr>
             <td class="feature-col">Prompt-based page generation</td>
-            <td><div class="td-flex"><i class="fa-solid fa-check icon-check"></i> <span style="color:#fff;font-size:14px">Full page from one prompt</span></div></td>
-            <td><div class="td-flex"><i class="fa-solid fa-triangle-exclamation icon-warn"></i> Limited</div></td>
-            <td><div class="td-flex"><i class="fa-solid fa-triangle-exclamation icon-warn"></i> Partial</div></td>
-            <td><div class="td-flex"><i class="fa-solid fa-triangle-exclamation icon-warn"></i> Manual</div></td>
-            <td><div class="td-flex"><i class="fa-solid fa-xmark icon-x"></i> Manual</div></td>
+            <td><div class="td-flex"><i aria-hidden="true" class="fa-solid fa-check icon-check"></i> <span style="color:#fff;font-size:14px">Full page from one prompt</span></div></td>
+            <td><div class="td-flex"><i aria-hidden="true" class="fa-solid fa-triangle-exclamation icon-warn"></i> Limited</div></td>
+            <td><div class="td-flex"><i aria-hidden="true" class="fa-solid fa-triangle-exclamation icon-warn"></i> Partial</div></td>
+            <td><div class="td-flex"><i aria-hidden="true" class="fa-solid fa-triangle-exclamation icon-warn"></i> Manual</div></td>
+            <td><div class="td-flex"><i aria-hidden="true" class="fa-solid fa-xmark icon-x"></i> Manual</div></td>
           </tr>
           <tr>
             <td class="feature-col">Static CDN hosting included</td>
-            <td><div class="td-flex"><i class="fa-solid fa-check icon-check"></i> <span style="color:#fff;font-size:14px">Built-in</span></div></td>
-            <td><div class="td-flex"><i class="fa-solid fa-xmark icon-x"></i> Separate plan</div></td>
-            <td><div class="td-flex"><i class="fa-solid fa-triangle-exclamation icon-warn"></i> Paid tier</div></td>
-            <td><div class="td-flex"><i class="fa-solid fa-xmark icon-x"></i> Separate</div></td>
-            <td><div class="td-flex"><i class="fa-solid fa-xmark icon-x"></i> Separate</div></td>
+            <td><div class="td-flex"><i aria-hidden="true" class="fa-solid fa-check icon-check"></i> <span style="color:#fff;font-size:14px">Built-in</span></div></td>
+            <td><div class="td-flex"><i aria-hidden="true" class="fa-solid fa-xmark icon-x"></i> Separate plan</div></td>
+            <td><div class="td-flex"><i aria-hidden="true" class="fa-solid fa-triangle-exclamation icon-warn"></i> Paid tier</div></td>
+            <td><div class="td-flex"><i aria-hidden="true" class="fa-solid fa-xmark icon-x"></i> Separate</div></td>
+            <td><div class="td-flex"><i aria-hidden="true" class="fa-solid fa-xmark icon-x"></i> Separate</div></td>
           </tr>
           <tr>
             <td class="feature-col">SEO-ready structure</td>
-            <td><div class="td-flex"><i class="fa-solid fa-check icon-check"></i> <span style="color:#fff;font-size:14px">Meta, schema, semantic HTML</span></div></td>
-            <td><div class="td-flex"><i class="fa-solid fa-triangle-exclamation icon-warn"></i> Basic</div></td>
-            <td><div class="td-flex"><i class="fa-solid fa-triangle-exclamation icon-warn"></i> Limited</div></td>
-            <td><div class="td-flex"><i class="fa-solid fa-xmark icon-x"></i> Manual setup</div></td>
-            <td><div class="td-flex"><i class="fa-solid fa-xmark icon-x"></i> Plugin-dependent</div></td>
+            <td><div class="td-flex"><i aria-hidden="true" class="fa-solid fa-check icon-check"></i> <span style="color:#fff;font-size:14px">Meta, schema, semantic HTML</span></div></td>
+            <td><div class="td-flex"><i aria-hidden="true" class="fa-solid fa-triangle-exclamation icon-warn"></i> Basic</div></td>
+            <td><div class="td-flex"><i aria-hidden="true" class="fa-solid fa-triangle-exclamation icon-warn"></i> Limited</div></td>
+            <td><div class="td-flex"><i aria-hidden="true" class="fa-solid fa-xmark icon-x"></i> Manual setup</div></td>
+            <td><div class="td-flex"><i aria-hidden="true" class="fa-solid fa-xmark icon-x"></i> Plugin-dependent</div></td>
           </tr>
           <tr>
             <td class="feature-col">White-label website builder</td>
-            <td><div class="td-flex"><i class="fa-solid fa-check icon-check"></i> <span style="color:#fff;font-size:14px">Full branding control</span></div></td>
-            <td><div class="td-flex"><i class="fa-solid fa-xmark icon-x"></i> Not supported</div></td>
-            <td><div class="td-flex"><i class="fa-solid fa-xmark icon-x"></i> Not supported</div></td>
-            <td><div class="td-flex"><i class="fa-solid fa-triangle-exclamation icon-warn"></i> Limited</div></td>
-            <td><div class="td-flex"><i class="fa-solid fa-triangle-exclamation icon-warn"></i> Plugin-dependent</div></td>
+            <td><div class="td-flex"><i aria-hidden="true" class="fa-solid fa-check icon-check"></i> <span style="color:#fff;font-size:14px">Full branding control</span></div></td>
+            <td><div class="td-flex"><i aria-hidden="true" class="fa-solid fa-xmark icon-x"></i> Not supported</div></td>
+            <td><div class="td-flex"><i aria-hidden="true" class="fa-solid fa-xmark icon-x"></i> Not supported</div></td>
+            <td><div class="td-flex"><i aria-hidden="true" class="fa-solid fa-triangle-exclamation icon-warn"></i> Limited</div></td>
+            <td><div class="td-flex"><i aria-hidden="true" class="fa-solid fa-triangle-exclamation icon-warn"></i> Plugin-dependent</div></td>
           </tr>
         </tbody>
       </table>
@@ -865,7 +894,6 @@
 <!-- ── FAQ ── -->
 <section class="section">
   <div class="section-inner">
-    <!-- BUG 4: Heading level skips from H2 (section-heading) to H4 inside FAQ items — no H3 used anywhere -->
     <h2 class="section-heading" style="margin-bottom:48px">Frequently Asked Questions</h2>
     <div class="faq-tabs">
       <button class="faq-tab active" onclick="setTab(this)">General</button>
@@ -875,29 +903,28 @@
     <div class="faq-list">
       <div class="faq-item open">
         <div class="faq-question" onclick="toggleFaq(this)">
-          <!-- BUG 4: Should be an H3 for correct hierarchy, not a span -->
-          <h4 class="faq-question-text">What is an AI landing page builder?</h4>
+          <h3 class="faq-question-text">What is an AI landing page builder?</h3>
           <button class="faq-toggle open" aria-label="Toggle">&#8722;</button>
         </div>
         <p class="faq-answer">An AI landing page builder is software that creates landing pages using artificial intelligence instead of manual design or templates. Website Studio applies this by generating page structure, layout, and content from a prompt.</p>
       </div>
       <div class="faq-item">
         <div class="faq-question" onclick="toggleFaq(this)">
-          <h4 class="faq-question-text">How does an AI landing page builder work?</h4>
+          <h3 class="faq-question-text">How does an AI landing page builder work?</h3>
           <button class="faq-toggle" aria-label="Toggle">&#43;</button>
         </div>
         <p class="faq-answer">Website Studio's AI analyzes your prompt to understand your business, audience, and goals, then generates a complete page structure with hero sections, feature blocks, testimonials, CTAs, and more — all optimized for conversion and SEO.</p>
       </div>
       <div class="faq-item">
         <div class="faq-question" onclick="toggleFaq(this)">
-          <h4 class="faq-question-text">Who is Website Studio built for?</h4>
+          <h3 class="faq-question-text">Who is Website Studio built for?</h3>
           <button class="faq-toggle" aria-label="Toggle">&#43;</button>
         </div>
         <p class="faq-answer">Website Studio is built for marketers, agencies, and growth teams who need to create and launch high-performing landing pages at scale — without needing developers or design tools.</p>
       </div>
       <div class="faq-item">
         <div class="faq-question" onclick="toggleFaq(this)">
-          <h4 class="faq-question-text">Do I need coding experience to use Website Studio?</h4>
+          <h3 class="faq-question-text">Do I need coding experience to use Website Studio?</h3>
           <button class="faq-toggle" aria-label="Toggle">&#43;</button>
         </div>
         <p class="faq-answer">No coding is required. Website Studio is designed for marketers and non-technical users. You describe what you need in plain language, and the AI handles the rest — from page structure to publishing.</p>
@@ -918,15 +945,17 @@
   </div>
 </section>
 
+</main>
+
 <!-- ── FOOTER ── -->
 <footer>
   <div class="footer-inner">
     <div class="footer-brand">
       <a href="#" class="footer-logo-text">Search<span style="color:var(--purple-link)">/</span>Atlas</a>
       <div class="footer-socials">
-        <a href="#" class="footer-social" aria-label="LinkedIn"><i class="fa-brands fa-linkedin-in"></i></a>
-        <a href="#" class="footer-social" aria-label="Instagram"><i class="fa-brands fa-instagram"></i></a>
-        <a href="#" class="footer-social" aria-label="Facebook"><i class="fa-brands fa-facebook-f"></i></a>
+        <a href="#" class="footer-social" aria-label="LinkedIn"><i aria-hidden="true" class="fa-brands fa-linkedin-in"></i></a>
+        <a href="#" class="footer-social" aria-label="Instagram"><i aria-hidden="true" class="fa-brands fa-instagram"></i></a>
+        <a href="#" class="footer-social" aria-label="Facebook"><i aria-hidden="true" class="fa-brands fa-facebook-f"></i></a>
       </div>
     </div>
     <div class="footer-cols">
@@ -982,26 +1011,24 @@
     document.querySelectorAll('.faq-tab').forEach(t => t.classList.remove('active'));
     btn.classList.add('active');
   }
+</script>
 
-  /*
-   * Task C — HubSpot form embed goes here.
-   * Replace YOUR_PORTAL_ID and YOUR_FORM_ID with real values.
-   *
-   * Example:
-   *
-   * <script src="//js.hsforms.net/forms/embed/v2.js"><\/script>
-   * <script>
-   *   hbspt.forms.create({
-   *     region: "na1",
-   *     portalId: "YOUR_PORTAL_ID",
-   *     formId: "YOUR_FORM_ID",
-   *     target: "#hubspot-form-target",
-   *     onFormSubmit: function($form) {
-   *       // GTM DataLayer push goes here
-   *     }
-   *   });
-   * <\/script>
-   */
+<script defer src="https://js.hsforms.net/forms/embed/v2.js"></script>
+<script>
+  document.addEventListener('DOMContentLoaded', function () {
+    if (window.hbspt) {
+      hbspt.forms.create({
+        region: "na1",
+        portalId: "YOUR_PORTAL_ID",
+        formId: "YOUR_FORM_ID",
+        target: "#hubspot-form-target",
+        onFormSubmit: function ($form) {
+          window.dataLayer = window.dataLayer || [];
+          window.dataLayer.push({ event: "hubspot_form_submit" });
+        }
+      });
+    }
+  });
 </script>
 </body>
 </html>
